@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unisalud - Instituto de Estudios de Medicina</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts para un diseño más atractivo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome para los iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ======================= HEADER / NAVBAR ======================= -->
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">
+                <!--<img src="assets/unlogoam.png" alt="Unisalud">-->
+                <img src="assets/unisaludAMAdos.png" alt="Unisalud">
+            </a>
+            <ul class="nav-links">
+                <!--
+                <li class="dropdown">
+                    <a href="#">Carreras <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="#">Medicina General</a></li>
+                        <li><a href="carreras/medicinah.html">Medicina Humana</a></li>
+                        <li><a href="#">Fisioterapia</a></li>
+                        <li><a href="#">Nutrición</a></li>
+                    </ul>
+                </li>
+                -->
+                <li><a href="pages/visitador.html">Visitador Médico</a></li>
+                <li><a href="pages/formacion.html">Formación Continua</a></li>
+                <li><a href="pages/talleres.html">Talleres</a></li>
+                <li><a href="pages/nosotros.html">Nosotros</a></li>
+            </ul>
+            <div class="hamburger-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ======================= SLIDER / HERO ======================= -->
+        <section id="hero-slider">
+            <div class="slider-wrapper">
+                <!-- Slide 1 -->
+                <div class="slide active">
+                    <div class="slide-content">
+                        <div class="slide-image">
+                            <img src="assets/refinado.png" alt="Doctores en formación continua">
+                        </div>
+                        <div class="slide-text">
+                            <h2>Formación Continua</h2>
+                            <p>Actualiza tus conocimientos con nuestros cursos especializados en medicina moderna. Mantente al día con las últimas técnicas y avances médicos.</p>
+                            <a href="#formacion-continua" class="btn-slide">Conoce nuestros cursos</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="slide">
+                    <div class="slide-content">
+                        <div class="slide-image">
+                            <img src="assets/visibgb.png" alt="Visitador médico profesional">
+                        </div>
+                        <div class="slide-text">
+                            <h2>Visitador Médico</h2>
+                            <p>Conviértete en el puente entre los avances farmacéuticos y los profesionales de la salud. Una carrera en constante crecimiento.</p>
+                            <a href="#" class="btn-slide">Más información</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="slide">
+                    <div class="slide-content">
+                        <div class="slide-image">
+                            <img src="assets/enfesin.png" alt="Estudiantes de medicina">
+                        </div>
+                        <div class="slide-text">
+                            <h2>Carreras Profesionales</h2>
+                            <p>Medicina, Enfermería, Fisioterapia y Nutrición. Construye tu futuro profesional en el apasionante mundo de las ciencias de la salud.</p>
+                            <a href="#carreras" class="btn-slide">Ver carreras</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 4 -->
+                <div class="slide">
+                    <div class="slide-content">
+                        <div class="slide-image doctora">
+                            <img src="assets/doctora.png" alt="Talleres médicos prácticos">
+                        </div>
+                        <div class="slide-text">
+                            <h2>Talleres Prácticos</h2>
+                            <p>Desarrolla habilidades clave con simuladores médicos de última generación. Práctica real para situaciones reales.</p>
+                            <a href="#" class="btn-slide">Conoce los talleres</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+            <div class="slider-indicators">
+                <span class="indicator active" data-slide="0"></span>
+                <span class="indicator" data-slide="1"></span>
+                <span class="indicator" data-slide="2"></span>
+                <span class="indicator" data-slide="3"></span>
+            </div>
+            
+        </section>
+
+
+        <!-- ======================= DIVISOR DE OLA ======================= -->
+         <!---->
+        <div class="wave-divider">
+            <svg class="wave-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25"></path>
+                <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5"></path>
+                <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"></path>
+            </svg>
+        </div>
+
+        <!-- ======================= CARRERAS PROFESIONALES ======================= -->
+        <section id="carreras" class="container section-padding">
+            <h2 class="section-title">Carreras Profesionales</h2>
+            <div class="carreras-grid">
+                <!-- Carrera 1 -->
+                <div class="carrera-card">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=300&fit=crop&crop=center" alt="Doctor especialista en medicina general">
+                    <h3>Medicina General</h3>
+                    <a href="#" class="btn">+ Información</a>
+                </div>
+                <!-- Carrera 2 -->
+                <div class="carrera-card">
+                    <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=400&h=300&fit=crop&crop=center" alt="Enfermera profesional">
+                    <h3>Enfermería</h3>
+                    <a href="#" class="btn">+ Información</a>
+                </div>
+                <!-- Carrera 3 -->
+                <div class="carrera-card">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop&crop=center" alt="Fisioterapeuta profesional">
+                    <h3>Fisioterapia</h3>
+                    <a href="#" class="btn">+ Información</a>
+                </div>
+                <!-- Carrera 4 -->
+                <div class="carrera-card">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&h=300&fit=crop&crop=center" alt="Nutricionista profesional">
+                    <h3>Nutrición</h3>
+                    <a href="#" class="btn">+ Información</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= INFO DESTACADA ======================= -->
+        <section id="info-destacada" class="container section-padding">
+             <div class="info-box">
+                <div class="info-image">
+                    <img src="assets/complevi.jpg" alt="Equipo médico profesional">
+                </div>
+                <div class="info-text">
+                    <h3>Visitador Médico</h3>
+                    <p>En Unisalud, te brindamos las herramientas, el conocimiento y la práctica que necesitas para convertirte en un profesional de la salud excepcional. Nuestro enfoque combina la excelencia académica con una profunda formación humana.</p>
+                    <a href="pages\visitador.html" class="btn-alt">Conoce más</a>
+                </div>
+             </div>
+        </section>
+
+        <!-- ======================= FORMACIÓN CONTINUA ======================= -->
+        <section id="formacion-continua" class="container section-padding">
+            <h2 class="section-title">Formación Continua</h2>
+            <div class="cursos-grid">
+                <!-- Ejemplo de curso (repetir 8 veces) -->
+                <div class="curso-card">
+                    <img src="assets/urgencias.jpg" alt="Doctor en urgencias médicas">
+                    <h4>Urgencias Médicas</h4>
+                </div>
+                <div class="curso-card">
+                    <img src="https://images.unsplash.com/photo-1628595351029-c2bf17511435?w=300&h=200&fit=crop&crop=center" alt="Especialista en cardiología">
+                    <h4>Cardiología Básica</h4>
+                </div>
+                <div class="curso-card">
+                    <img src="assets/gestion.jpg" alt="Gestión hospitalaria">
+                    <h4>Gestión Hospitalaria</h4>
+                </div>
+                <div class="curso-card">
+                    <img src="assets/farmaco.jpg">
+                    <h4>Farmacología Clínica</h4>
+                </div>
+                <div class="curso-card">
+                    <img src="assets/pediatria.jpg" alt="Pediatra examinando paciente">
+                    <h4>Pediatría Práctica</h4>
+                </div>
+                <div class="curso-card">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=300&h=200&fit=crop&crop=center" alt="Profesional de salud pública">
+                    <h4>Salud Pública</h4>
+                </div>
+                <div class="curso-card">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=300&h=200&fit=crop&crop=center" alt="Médico realizando soporte vital">
+                    <h4>Soporte Vital Básico</h4>
+                </div>
+                <div class="curso-card">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=200&fit=crop&crop=center" alt="Especialista en imagenología">
+                    <h4>Imagenología</h4>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= POR QUÉ ESTUDIAR EN UNISALUD ======================= -->
+        <section id="beneficios" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">¿Por qué estudiar en Unisalud?</h2>
+                <p class="section-subtitle">Conoce los principales beneficios de estudiar en nuestra institución.</p>
+                <div class="beneficios-grid">
+                    <!-- Beneficio 1 -->
+                    <div class="beneficio-item">
+                        <div class="beneficio-globo"><i class="fa-solid fa-user-doctor"></i></div>
+                        <p>Plana docente de primer nivel.</p>
+                    </div>
+                    <!-- Beneficio 2 -->
+                    <div class="beneficio-item">
+                        <div class="beneficio-globo"><i class="fa-solid fa-microscope"></i></div>
+                        <p>Laboratorios de última generación.</p>
+                    </div>
+                    <!-- Beneficio 3 -->
+                    <div class="beneficio-item">
+                        <div class="beneficio-globo"><i class="fa-solid fa-hospital"></i></div>
+                        <p>Convenios con los mejores hospitales.</p>
+                    </div>
+                    <!-- Beneficio 4 -->
+                    <div class="beneficio-item">
+                        <div class="beneficio-globo"><i class="fa-solid fa-globe"></i></div>
+                        <p>Certificación internacional.</p>
+                    </div>
+                    <!-- Beneficio 5 -->
+                    <div class="beneficio-item">
+                        <div class="beneficio-globo"><i class="fa-solid fa-book-open-reader"></i></div>
+                        <p>Biblioteca virtual 24/7.</p>
+                    </div>
+                    <!-- Beneficio 6 -->
+                    <div class="beneficio-item">
+                        <div class="beneficio-globo"><i class="fa-solid fa-users"></i></div>
+                        <p>Tutoría y seguimiento personalizado.</p>
+                    </div>
+                    <!-- Beneficio 7 -->
+                    <div class="beneficio-item">
+                        <div class="beneficio-globo"><i class="fa-solid fa-briefcase-medical"></i></div>
+                        <p>Bolsa de trabajo exclusiva.</p>
+                    </div>
+                    <!-- Beneficio 8 -->
+                    <div class="beneficio-item">
+                        <div class="beneficio-globo"><i class="fa-solid fa-laptop-medical"></i></div>
+                        <p>Modalidades flexibles y online.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= NUESTRAS SEDES ======================= -->
+        <section id="sedes" class="container section-padding">
+            <h2 class="section-title">Nuestras Sedes</h2>
+            <div class="sedes-grid">
+                <div class="sede-card">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=500&h=300&fit=crop&crop=center" alt="Hospital y equipo médico">
+                    <h3>Sede Arequipa</h3>
+                    <p>Cooperativa Daniel Alcides Carrion G-24 jlbyr</p>
+                </div>
+                <div class="sede-card">
+                    <img src="assets/aula-virtual.jpg" alt="Computadora laptop para estudios online">
+                    <h3>Modalidad Online</h3>
+                    
+                    <p>Estudia desde casa</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ======================= FOOTER ======================= -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <a href="index.html" class="logo">
+                    <!--<img src="assets/unlogoam.png" alt="Unisalud">-->
+                    <img src="assets/unisaludAMAdos.png" alt="Unisalud">
+
+                </a>
+                <p>Formando a los líderes de la salud del mañana.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="#">Carreras</a></li>
+                    <li><a href="/pages/formacion.html">Formación Continua</a></li>
+                    <li><a href="pages/nosotros.html">Nosotros</a></li>
+                    <li><a href="pages/">Sedes</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <p><i class="fa-solid fa-phone"></i> +51 993113247</p>
+                <p><i class="fa-solid fa-phone"></i> +51 968207693</p>
+                <p><i class="fa-solid fa-envelope"></i> info@unisalud.edu</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Unisalud. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- ======================= BOTÓN WHATSAPP FLOTANTE ======================= -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/51993113247" target="_blank" class="whatsapp-btn" title="¡Unisalud a tu alcance!">
+            <img src="assets/whatsapp.webp" alt="WhatsApp">
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
